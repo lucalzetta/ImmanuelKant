@@ -645,10 +645,10 @@ Avanzamento e conclusione della lavorazione de DEL LIMITE ESTREMO
 Avanzamento e conclusione della lavorazione del paragrafo LII 'Campo e limiti della ragion pratica.'
 Avvio e conclusione della lavorazione del paragrafo LIII 'Limiti nella spiegazione del sentimento morale.'
 Avvio e conclusione della lavorazione del paragrafo LIV 'Limite supremo dell'indagine morale.'
-Avvio della lavorazione del file Section0013.xhtml
-Avanzamento e conclusione della lavorazione della NOTA CONCLUSIVA
-Avvio della lavorazione del paragrafo LV 'Necessità come principio e condizionatezza come limite della ragione.'
-Il file Section0015.xhtml resta in attesa di lavorazione
+Avvio e conclusione della lavorazione del file Section0013.xhtml
+Avvio e conclusione della lavorazione della NOTA CONCLUSIVA
+Avvio e conclusione della lavorazione del paragrafo LV 'Necessità come principio e condizionatezza come limite della ragione.'
+Avvio della lavorazione del file Section0015.xhtml
 Il file note.xhtml è in fase di lavorazione
 Il file ODT è alla REV 33
 La scansione del pdf è giunta alla pagina 126
