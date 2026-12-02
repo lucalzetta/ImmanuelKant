@@ -639,7 +639,7 @@ Il file ODT è alla REV 32
 La scansione del pdf è giunta alla pagina 126
 
 dom 29 nov 2026, 15:25:58, CET
-Avanzamento della lavorazione del file Section0012.xhtml
+Avanzamento e conclusione della lavorazione del file Section0012.xhtml
 Avanzamento e conclusione della lavorazione della SEZIONE TERZA
 Avanzamento e conclusione della lavorazione de DEL LIMITE ESTREMO
 Avanzamento e conclusione della lavorazione del paragrafo LII 'Campo e limiti della ragion pratica.'
@@ -651,5 +651,24 @@ Avvio e conclusione della lavorazione del paragrafo LV 'Necessità come principi
 Avvio della lavorazione del file Section0015.xhtml
 Il file note.xhtml è in fase di lavorazione
 Il file ODT è alla REV 33
-La scansione del pdf è giunta alla pagina 126
+La scansione del pdf è giunta alla pagina 141
+
+lun 30 nov 2026, 09:14:32, CET
+Avanzamento della lavorazione del file Section0015.xhtml
+Il file note.xhtml è in fase di lavorazione
+Il file ODT è alla REV 34
+La scansione del pdf è giunta alla pagina 152 ed è stata completata
+
+mar 1 dic 2026, 11:29:41, CET
+Avanzamento della lavorazione del file Section0015.xhtml
+Il file note.xhtml è in fase di lavorazione
+Il file ODT è alla REV 34
+
+mer 2 dic 2026, 11:57:13, CET
+Avanzamento e conclusione della lavorazione del file Section0015.xhtml
+Concluso il controllo delle note
+Ultime fasi di formattazione della nota del traduttore
+Il file note.xhtml è sato ultimato
+Il file ODT è alla REV 34
+La composizione dell'epub è conclusa, il libro resta in attesa di revisione.
 
